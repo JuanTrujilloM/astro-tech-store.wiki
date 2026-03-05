@@ -1,0 +1,31 @@
+# Project Wiki
+
+## Application Description
+
+---
+
+## Team Members
+
+- **Juan Esteban Trujillo Montes** – Project Architect  
+- **Andres Pérez Quinchía** – Developer  
+- **Juan Sebastian Lizcano** – Developer  
+
+---
+
+## Project Documentation
+
+### Deliverable
+
+[Deliverables](Deliverables)
+
+---
+
+### Programming Style Guide
+
+[Programming Style Guide](Programming-Style-Guide)
+
+---
+
+### Programming Rules
+
+[Programming Rules](Programming-Rules)
