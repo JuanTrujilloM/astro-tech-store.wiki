@@ -1,7 +1,5 @@
 # Deliverable 1
 
----
-
 
 ## 1. Team Logo
 
