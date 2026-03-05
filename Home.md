@@ -6,9 +6,11 @@
 
 ## Team Members
 
-- **Juan Esteban Trujillo Montes** – Project Architect  
-- **Andres Pérez Quinchía** – Developer  
-- **Juan Sebastian Lizcano** – Developer  
+| Name                          | Role                |
+|-------------------------------|---------------------|
+| Juan Esteban Trujillo Montes  | Project Architect   |
+| Andres Pérez Quinchía         | Developer   |
+| Juan Sebastian Lizcano        | Developer  |
 
 ---
 
