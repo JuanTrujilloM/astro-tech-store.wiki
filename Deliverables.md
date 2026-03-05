@@ -29,9 +29,3 @@
 
 ## 4. Architecture Diagram
 
-
----
-
-
-## 5. Laravel Implementation
-
