@@ -16,7 +16,7 @@
 
 ## Project Documentation
 
-### Deliverable
+### Deliverables
 
 [Deliverables](Deliverables)
 
