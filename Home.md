@@ -17,18 +17,12 @@
 
 ## Project Documentation
 
-### Deliverables
-
-[Deliverables](Deliverables)
+### 1. [Deliverables](Deliverables)
 
 ---
 
-### Programming Style Guide
-
-[Programming Style Guide](Programming-Style-Guide)
+### 2. [Programming Style Guide](Programming-Style-Guide)
 
 ---
 
-### Programming Rules
-
-[Programming Rules](Programming-Rules)
+### 3. [Programming Rules](Programming-Rules)
