@@ -27,5 +27,10 @@ The application is developed as a web system following the MVC architectural pat
 ## Project Documentation
 
 #### 1. [Deliverables](Deliverables)
+This section contains the main deliverables of the project, including the team logo, the final verbal model describing the system, the domain class diagram, and the MVC architecture diagram.
+
 #### 2. [Programming Style Guide](Programming-Style-Guide)
+This section defines the coding style used in the project, including formatting conventions and guidelines to ensure consistency across the codebase.
+
 #### 3. [Programming Rules](Programming-Rules)
+This section describes the programming rules that must be followed during development, including guidelines for controllers, models, views, and routes to maintain a clean and organized Laravel project.
