@@ -2,7 +2,6 @@
 
 ## Application Description
 
-AstroTech is a web-based e-commerce platform built with Laravel 12 and MySQL, designed to manage and sell technology products through a structured MVC architecture.
 
 ---
 
