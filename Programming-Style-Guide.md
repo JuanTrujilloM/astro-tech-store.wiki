@@ -163,6 +163,11 @@ If a functionality is repeated, it should be reused through **functions or class
 
 Code should be written in a way that makes it **easy to modify in the future**.
 
+## Dependency Inversion
+
+High-level modules should **not depend directly on low-level modules**.  
+Instead, both should depend on **abstractions** (e.g., interfaces).  
+
 ---
 # 6. Commit Best Practices
 
