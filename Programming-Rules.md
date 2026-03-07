@@ -198,11 +198,9 @@ The project follows these indentation rules:
 Example:
 
 ```php
-public function getProducts()
+public function about()
 {
-    $products = Product::all();
-
-    return view('products.index', compact('products'));
+    return view('home.about');
 }
 ```
 
