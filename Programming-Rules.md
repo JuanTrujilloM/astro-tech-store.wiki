@@ -2,8 +2,6 @@
 
 This guide defines the formatting and style rules that must be followed during the development of the project. The goal is to maintain clean, consistent, and maintainable code across the entire team.
 
-The project uses automatic tools and several programming conventions.
-
 ---
 
 # 1. Formatting Tools
