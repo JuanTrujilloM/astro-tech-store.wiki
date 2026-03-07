@@ -1,5 +1,3 @@
-# Programming Style Guide
-
 This guide defines the formatting and style rules that must be followed during the development of the project. The goal is to maintain clean, consistent, and maintainable code across the entire team.
 
 ---
