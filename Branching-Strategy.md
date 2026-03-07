@@ -1,7 +1,4 @@
-# Branching Strategy
-
 The project follows a branching strategy based on two main branches and feature branches.  
-This approach helps maintain a stable version of the project while allowing the team to develop new features in a controlled and organized way.
 
 ---
 
