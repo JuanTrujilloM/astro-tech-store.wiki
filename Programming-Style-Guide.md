@@ -8,7 +8,7 @@ This guide defines the formatting and style rules that must be followed during t
 
 ## Prettier – Code Formatter
 
-All team members must install the **Prettier – Code Formatter** extension in **Visual Studio Code**.
+All team members must install the Prettier – Code Formatter extension in Visual Studio Code.
 
 Prettier will be used to maintain consistent formatting for:
 
@@ -20,9 +20,9 @@ Prettier will be used to maintain consistent formatting for:
 
 ## Laravel Pint
 
-The project will use **Laravel Pint** to automatically apply the recommended style conventions for **Laravel and PHP projects**.
+The project will use Laravel Pint to automatically apply the recommended style conventions for Laravel and PHP projects.
 
-Laravel Pint is based on **PHP-CS-Fixer** and mainly follows the **PSR-12** standard.
+Laravel Pint is based on PHP-CS-Fixer and mainly follows the PSR-12 standard.
 
 ### Running Pint
 
@@ -36,7 +36,7 @@ This will automatically fix style issues in PHP files.
 
 ### Recommendation
 
-Before making a commit, it is recommended to run **Pint** to ensure that the code follows the project style.
+Before making a commit, it is recommended to run Pint to ensure that the code follows the project style.
 
 ---
 
@@ -46,7 +46,7 @@ To maintain consistency in the code, the following rules must be followed.
 
 ## Classes
 
-Use **PascalCase**
+Use PascalCase
 
 Example:
 
@@ -58,7 +58,7 @@ UserController
 
 ## Methods and Functions
 
-Use **camelCase**
+Use camelCase
 
 Example:
 
@@ -70,7 +70,7 @@ generateInvoice()
 
 ## Variables
 
-Use **camelCase**
+Use camelCase
 
 Example:
 
@@ -82,7 +82,7 @@ $productList
 
 ## Constants
 
-Use **UPPER_CASE**
+Use UPPER_CASE
 
 Example:
 
@@ -99,7 +99,7 @@ Laravel conventions must be respected.
 
 ## Controllers
 
-**Location**
+Location
 
 ```
 app/Http/Controllers
@@ -107,7 +107,7 @@ app/Http/Controllers
 
 ## Models
 
-**Location**
+Location
 
 ```
 app/Models
@@ -115,23 +115,23 @@ app/Models
 
 ## Views
 
-**Location**
+Location
 
 ```
 resources/views
 ```
 
-**Rules**
+Rules
 
-- Use **Blade**
+- Use Blade
 - Avoid complex logic inside views
-- Use **layouts** to reuse structure
+- Use layouts to reuse structure
 
 ---
 
 # 4. Comments and Documentation
 
-Each file must include an initial comment with the **author of the code**.
+Each file must include an initial comment with the author of the code.
 
 Example:
 
@@ -157,27 +157,28 @@ During development the following principles should be applied.
 ## DRY (Don't Repeat Yourself)
 
 Avoid duplicating code.  
-If a functionality is repeated, it should be reused through **functions or classes**.
+If a functionality is repeated, it should be reused through functions or classes.
 
 ## ETC (Easier To Change)
 
-Code should be written in a way that makes it **easy to modify in the future**.
+Code should be written in a way that makes it easy to modify in the future.
 
 ## Dependency Inversion
 
-High-level modules should **not depend directly on low-level modules**.  
-Instead, both should depend on **abstractions** (e.g., interfaces).  
+High-level modules should not depend directly on low-level modules.  
+Instead, both should depend on abstractions (e.g., interfaces).  
 
 ---
+
 # 6. Commit Best Practices
 
-Commits should clearly **describe the changes made** so that anyone reading the history can understand what was done and why.
+Commits should clearly describe the changes made so that anyone reading the history can understand what was done and why.
 
 ## Recommended Commit Types
 
-- **feat**: A new feature  
-- **fix**: A bug fix  
-- **docs**: Documentation changes  
+- feat: A new feature  
+- fix: A bug fix  
+- docs: Documentation changes  
 
 ## Examples
 
@@ -196,8 +197,8 @@ docs: add code style guidelines for controllers and models
 
 The project follows these indentation rules:
 
-- **4 spaces per indentation level**
-- **Spaces instead of tabs**
+- 4 spaces per indentation level
+- Spaces instead of tabs
 - Consistent alignment of blocks
 
 Example:
@@ -213,7 +214,7 @@ public function about()
 
 # 8. Import Rules (Use Statements)
 
-All PHP imports should be declared at the **top of the file** using `use`.
+All PHP imports should be declared at the top of the file using `use`.
 
 Example:
 
