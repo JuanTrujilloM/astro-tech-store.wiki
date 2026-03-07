@@ -34,3 +34,6 @@ This section defines the coding style used in the project, including formatting 
 
 #### 3. [Programming Rules](Programming-Rules)
 This section describes the programming rules that must be followed during development, including guidelines for controllers, models, views, and routes to maintain a clean and organized Laravel project.
+
+#### 4. [Branching Strategy](Branching-Strategy)
+This section describes the Git workflow used in the project. It explains how branches are organized, how new features are developed using feature branches, and how changes are merged into the develop and main branches to maintain a stable and controlled development process.
