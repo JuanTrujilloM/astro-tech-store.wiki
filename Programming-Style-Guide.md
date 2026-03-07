@@ -148,7 +148,46 @@ It is also recommended to document:
 
 ---
 
-# 5. Development Principles
+# 5. Indentation Rules
+
+The project follows these indentation rules:
+
+- 4 spaces per indentation level
+- Spaces instead of tabs
+- Consistent alignment of blocks
+
+Example:
+
+```php
+public function about()
+{
+    return view('home.about');
+}
+```
+
+---
+
+# 6. Import Rules (Use Statements)
+
+All PHP imports should be declared at the top of the file using `use`.
+
+Example:
+
+```php
+use App\Models\Product;
+use App\Services\OrderService;
+use Illuminate\Http\Request;
+```
+
+Rules:
+
+- Avoid unnecessary imports
+- Group imports logically
+- Do not use fully qualified class names inside the code if imports are defined
+
+--- 
+
+# 7. Development Principles
 
 During development the following principles should be applied.
 
@@ -168,7 +207,7 @@ Instead, both should depend on abstractions (e.g., interfaces).
 
 ---
 
-# 6. Commit Best Practices
+# 8. Commit Best Practices
 
 Commits should clearly describe the changes made so that anyone reading the history can understand what was done and why.
 
@@ -189,41 +228,4 @@ fix: correct calculation of total price in OrderService
 docs: add code style guidelines for controllers and models
 ```
 
----
 
-# 7. Indentation Rules
-
-The project follows these indentation rules:
-
-- 4 spaces per indentation level
-- Spaces instead of tabs
-- Consistent alignment of blocks
-
-Example:
-
-```php
-public function about()
-{
-    return view('home.about');
-}
-```
-
----
-
-# 8. Import Rules (Use Statements)
-
-All PHP imports should be declared at the top of the file using `use`.
-
-Example:
-
-```php
-use App\Models\Product;
-use App\Services\OrderService;
-use Illuminate\Http\Request;
-```
-
-Rules:
-
-- Avoid unnecessary imports
-- Group imports logically
-- Do not use fully qualified class names inside the code if imports are defined
