@@ -4,15 +4,13 @@ This guide defines the formatting and style rules that must be followed during t
 
 # 1. Formatting Tools
 
-## Prettier – Code Formatter
+## Blade Templates Formatting
 
-All team members must install the Prettier – Code Formatter extension in Visual Studio Code.
+To maintain consistent formatting for Laravel Blade templates (`.blade.php`), install the following VS Code extension:
 
-Prettier will be used to maintain consistent formatting for:
+- shufo.vscode-blade-formatter – Automatically formats Blade files to improve readability and maintain consistency.
 
-- HTML  
-- PHP/Blade  
-- CSS  
+> After installing, VS Code will format Blade files on save if you have `Format On Save` enabled.
 
 ---
 
@@ -35,6 +33,19 @@ This will automatically fix style issues in PHP files.
 ### Recommendation
 
 Before making a commit, it is recommended to run Pint to ensure that the code follows the project style.
+
+---
+## Prettier – Code Formatter
+
+All team members must install the Prettier – Code Formatter extension in Visual Studio Code.
+
+Prettier will be used to maintain consistent formatting for:
+
+- HTML  
+- JavScript 
+- CSS
+
+But in our project we only will use prettier to format CSS.
 
 ---
 
