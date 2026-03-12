@@ -20,9 +20,9 @@
 
 ---
 
-
 ## 3. Class Diagram
 
+<img width="1111" alt="Diagrama de Clases Tienda Tecnológica drawio (7)" src="https://github.com/user-attachments/assets/82e08e50-f318-4cf6-a99d-bc8e85c1b174" />
 
 ---
 
