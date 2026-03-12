@@ -11,12 +11,23 @@
 
 ### Project Description
 
+This project is a virtual store specializing in a wide range of consumer electronics, ranging from peripherals like mice and keyboards to audio equipment such as speakers, microphones, and headphones. The system enables registered clients to browse the store's inventory, purchase available stock, save specific products to a favorites list, and provide feedback through ratings and written reviews for previously purchased items.
+
 ### Project Scope
+
+
 
 ### Actors Involved
 
+The app is designed with two primary user roles in mind:
+
+- The Administrator: Responsible for overseeing all backend operations. This includes monitoring inventory levels, tracking order volume, managing the user database, and moderating product reviews.
+
+- The User: Interacts primarily with the storefront and commerce features. This includes account creation and management, placing orders, and browsing the product catalog.
+
 ### Benefits of the Proposal
 
+The platform would allow for an intuitive and user-friendly interface that simplifies the purchasing product. It would also greatly improve the accesibility to the store, and create a real-time inventory that can greatly benefit both the consumer and the manager. It would improve greatly the performance and the revenue of the store thanks to the user feedback and reviews of the products of the store.
 
 ---
 
