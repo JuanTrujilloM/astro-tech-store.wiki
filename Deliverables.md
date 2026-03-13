@@ -3,16 +3,21 @@
 
 ## 1. Team Identity
 
-### 1.1 Logo
+Our team is called Parallel Phantoms. We chose this name because it represents the way we work: all team members work in parallel, supporting each other to move forward efficiently and collaboratively throughout the development of the project.
+
+Below is the team logo and the visual identity that will be used in the project documentation.
+
+### 1.1 Team Logo
+<img width="697" height="697" alt="logo quipo" src="https://github.com/user-attachments/assets/d50e68ed-13af-42a7-9e29-0d91ec7abc89" />
+
+### 1.2 Project Logo
 ![Linea Gráfica Astro Tech](https://github.com/user-attachments/assets/75431b6f-d55c-49bf-9176-269f3e7e5f9a)
 
-### 1.2 Fonts
+### 1.3 Fonts
 ![Linea Gráfica Astro Tech 3](https://github.com/user-attachments/assets/053ccf3f-d0b9-4834-95ec-7fb505fccb56)
 
-
-### 1.3 Color Palette
+### 1.4 Color Palette
 ![Linea Gráfica Astro Tech 2](https://github.com/user-attachments/assets/fb05f081-dd38-48d7-a01c-da9d2c795462)
-
 
 ---
 
