@@ -1,7 +1,7 @@
 # Deliverable 1
 
 
-## 1. Team Logo, fonts and color palette
+## 1. Team Identity
 
 ### 1.1 Logo
 ![Linea Gráfica Astro Tech](https://github.com/user-attachments/assets/75431b6f-d55c-49bf-9176-269f3e7e5f9a)
