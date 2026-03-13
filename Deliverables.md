@@ -25,7 +25,7 @@ This project is a virtual store specializing in a wide range of consumer electro
 
 ### Project Scope
 
-
+The project scope encompasses the development of a secure, web-based e-commerce ecosystem designed to facilitate the sale of technology peripherals and audio hardware. The system enables registered users to perform end-to-end transactions, from searching and filtering inventory to managing a virtual shopping cart and saving "favorite" items for later. The system will also allow the users of the app to write reviews and ratings of the items they buy to interact with other users who might be interested in them. The project also takes into consideration the managerial side of the business, allowing the administrators to manage inventory of the stock of the store, track orders and moderate reviews of the products. By focusing on these core functional areas the project establishes a complete, self-sustaining digital storefront
 
 ### Actors Involved
 
