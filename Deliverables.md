@@ -2,7 +2,7 @@
 
 
 ## 1. Team Logo
-
+![Linea Gráfica Astro Tech](https://github.com/user-attachments/assets/75431b6f-d55c-49bf-9176-269f3e7e5f9a)
 
 ---
 
