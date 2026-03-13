@@ -1,9 +1,18 @@
 # Deliverable 1
 
 
-## 1. Team Logo
+## 1. Team Logo, fonts and color palette
 
+### 1.1 Logo
 ![Linea Gráfica Astro Tech](https://github.com/user-attachments/assets/75431b6f-d55c-49bf-9176-269f3e7e5f9a)
+
+### 1.2 Fonts
+![Linea Gráfica Astro Tech 3](https://github.com/user-attachments/assets/053ccf3f-d0b9-4834-95ec-7fb505fccb56)
+
+
+### 1.3 Color Palette
+![Linea Gráfica Astro Tech 2](https://github.com/user-attachments/assets/fb05f081-dd38-48d7-a01c-da9d2c795462)
+
 
 ---
 
