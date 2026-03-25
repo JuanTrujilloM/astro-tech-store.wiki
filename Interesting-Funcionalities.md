@@ -1,71 +1,99 @@
-A continuación se describen las 4 funcionalidades extra implementadas en el proyecto, junto con los archivos y líneas exactas donde comienza cada implementación.
+Below are descriptions of the four additional features implemented in the project, along with the exact files and lines where each implementation begins.
 
 ---
 
-### 1. Filtrado de productos con diferentes filtros
+### 1. Product Filtering with Different Filters
 
-Permite buscar productos por nombre, rango de precios y valoración mínima.
+Allows you to search for products by name, price range, and minimum rating.
 
-| Archivo | Línea | Descripción |
+| File | Line | Description |
+
 |---------|-------|-------------|
-| `app/Http/Controllers/ProductController.php` | 16 | Método `index()` con toda la lógica de filtrado |
-| `app/Http/Requests/SearchProductsRequest.php` | 25 | Reglas de validación de los filtros |
-| `resources/views/product/index.blade.php` | 93 | Formulario de filtros en la vista |
-| `routes/web.php` | 14 | Ruta GET `/products` |
 
-**Filtros disponibles:**
-- Búsqueda por nombre y descripción del producto
-- Precio mínimo y máximo
-- Valoración mínima (1-5 estrellas)
+`application/Http/Controllers/ProductController.php` | 16 | `index()` method with all the filtering logic |
+
+`app/Http/Requests/SearchProductsRequest.php` | 25 | Filter validation rules |
+
+`resources/views/product/index.blade.php` | 93 | Filter form in the view |
+
+`routes/web.php` | 14 | GET route `/products` |
+
+**Available Filters:**
+- Search by product name and description
+- Minimum and maximum price
+- Minimum rating (1-5 stars)
 
 ---
 
-### 2. Productos favoritos
+### 2. Favorite Products
 
-Permite añadir productos como favoritos (almacenados en sesión) y mostrarlos al inicio del listado de productos.
+Allows you to add products as favorites (stored in session) and display them at the top of the product list.
 
-| Archivo | Línea | Descripción |
+| File | Line | Description |
+
 |---------|-------|-------------|
-| `app/Http/Controllers/FavoriteController.php` | 15 | Método `add()` para añadir a favoritos |
-| `app/Http/Controllers/FavoriteController.php` | 27 | Método `remove()` para eliminar de favoritos |
-| `app/Http/Controllers/ProductController.php` | 59 | Ordenamiento que coloca favoritos al inicio |
-| `resources/views/product/index.blade.php` | 179 | Botón toggle de favoritos en las tarjetas de producto |
-| `routes/web.php` | 38 | Rutas POST para añadir/eliminar favoritos |
+
+`app/Http/Controllers/FavoriteController.php` | 15 | `add()` method to add to favorites |
+
+`app/Http/Controllers/FavoriteController.php` | 27 | `remove()` method to remove favorites |
+
+`application/Http/Controllers/ProductController.php` | 59 | Sort that places favorites at the top |
+
+`resources/views/product/index.blade.php` | 179 | Toggle button for favorites on product cards |
+| `routes/web.php` | 38 | POST routes to add/remove favorites |
 
 ---
 
-### 3. Top 3 de productos más comprados
+### 3. Top 3 Most Purchased Products
 
-Muestra los 3 productos más vendidos basándose en la cantidad de items en órdenes no canceladas.
+Displays the 3 best-selling products based on the number of items in orders that were not canceled.
 
-| Archivo | Línea | Descripción |
+| File | Line | Description |
+
 |---------|-------|-------------|
-| `app/Models/Product.php` | 99 | Método estático `getMostPurchased()` con la consulta |
-| `app/Http/Controllers/HomeController.php` | 20 | Llamada al método para la página de inicio |
-| `app/Http/Controllers/ProductController.php` | 77 | Llamada al método para la página de productos |
-| `resources/views/home/index.blade.php` | 84 | Sección "Top Sellers" en la vista de inicio |
-| `resources/views/product/index.blade.php` | 16 | Carrusel de productos más comprados |
+
+`application/Models/Product.php` | 99 | Static method `getMostPurchased()` with the query |
+
+`app/Http/Controllers/HomeController.php` | 20 | Method call for the homepage |
+
+`application/Http/Controllers/ProductController.php` | 77 | Method call for the product page |
+
+`resources/views/home/index.blade.php` | 84 | "Top Sellers" section in the homeview |
+
+`resources/views/product/index.blade.php` | 16 | Most Purchased Products Carousel |
 
 ---
 
-### 4. Códigos de descuento en la compra
+### 4. Discount Codes at Checkout
 
-Permite aplicar un código de descuento al momento de comprar. Los códigos se validan de forma case-insensitive.
+Allows you to apply a discount code at checkout. Codes are case-insensitive.
 
-| Archivo | Línea | Descripción |
+| File | Line | Description |
+
 |---------|-------|-------------|
-| `app/Http/Controllers/CartController.php` | 22 | Constante `DISCOUNT_CODES` con los códigos válidos |
-| `app/Http/Controllers/CartController.php` | 88 | Método `applyDiscount()` para aplicar el código |
-| `app/Http/Controllers/CartController.php` | 112 | Método `removeDiscount()` para eliminar el descuento |
-| `app/Http/Requests/ApplyDiscountRequest.php` | 27 | Validación del código de descuento |
-| `resources/views/cart/index.blade.php` | 74 | Formulario y badge de descuento en la vista del carrito |
-| `routes/web.php` | 21 | Rutas POST para aplicar/eliminar descuento |
 
-**Códigos disponibles:**
+`app/Http/Controllers/CartController.php` | 22 | Constant `DISCOUNT_CODES` with valid codes |
 
-| Código | Descuento |
+`app/Http/Controllers/CartController.php` | 88 | Method `applyDiscount()` to apply the code |
+
+`app/Http/Controllers/CartController.php` | 112 | Method `removeDiscount()` to remove the discount |
+
+`application/Http/Requests/ApplyDiscountRequest.php` | 27 | Discount code validation |
+
+`resources/views/cart/index.blade.php` | 74 | Discount form and badge in the cart view |
+
+`routes/web.php` | 21 | POST routes to apply/remove discount |
+
+**Available codes:**
+
+| Code | discount |
+
 |--------|-----------|
-| `DanielCOrrea` | 20% |
-| `SoftwareArchitecture` | 10% |
-| `SecretCode` | 30% |
-| `QueCochinadaDeCodigo` | 100% (gratis) |
+
+`DanielCOrrea` | 20% |
+
+`Software Architecture` | 10% |
+
+`Secret Code` | 30% |
+
+`WhatCossyCode` | 100% (free) |
