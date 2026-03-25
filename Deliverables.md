@@ -51,5 +51,5 @@ The platform would allow for an intuitive and user-friendly interface that simpl
 
 
 ## 4. Architecture Diagram
-<img height="1161" alt="Diagrama de Clases Tienda Tecnológica drawio (8)" src="https://github.com/user-attachments/assets/d3136989-b176-42c9-a617-d85cdfe8797c" />
+<img alt="Diagrama de Clases Tienda Tecnológica drawio (8)" src="https://github.com/user-attachments/assets/d3136989-b176-42c9-a617-d85cdfe8797c" />
 
