@@ -20,7 +20,7 @@ Allows searching products by name, price range, and minimum rating.
 
 **Evidence:**
 
-<img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/ab0d4efd-fd55-46d2-b17d-b6d2ad8584fa" />
+<img alt="image" src="https://github.com/user-attachments/assets/ab0d4efd-fd55-46d2-b17d-b6d2ad8584fa" />
 
 
 ---
@@ -39,7 +39,7 @@ Allows adding products as favorites (stored in session) and displaying them at t
 
 **Evidence:**
 
-<img width="1919" height="1029" alt="image" src="https://github.com/user-attachments/assets/c46c2d5e-9f1d-4f5b-801c-d626a8dab4ce" />
+<img alt="image" src="https://github.com/user-attachments/assets/c46c2d5e-9f1d-4f5b-801c-d626a8dab4ce" />
 
 ---
 
@@ -57,7 +57,7 @@ Displays the 3 best-selling products based on item quantities from non-cancelled
 
 **Evidence:**
 
-<img width="1919" height="1026" alt="image" src="https://github.com/user-attachments/assets/7d606b96-f896-4caa-9abf-1044f3666b3f" />
+<img alt="image" src="https://github.com/user-attachments/assets/7d606b96-f896-4caa-9abf-1044f3666b3f" />
 
 
 ---
@@ -86,4 +86,4 @@ Allows applying a discount code when purchasing. Codes are validated in a case-i
 
 **Evidence:**
 
-<img width="1919" height="1027" alt="image" src="https://github.com/user-attachments/assets/b3f7ef97-1e1e-4c97-8f22-e00c2b98ee14" />
+<img alt="image" src="https://github.com/user-attachments/assets/b3f7ef97-1e1e-4c97-8f22-e00c2b98ee14" />
