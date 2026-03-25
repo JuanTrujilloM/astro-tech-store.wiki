@@ -13,10 +13,7 @@ Below is the team logo and the visual identity that will be used in the project 
 ### 1.2 Project Logo
 <img src="https://github.com/user-attachments/assets/75431b6f-d55c-49bf-9176-269f3e7e5f9a" width="300"/>
 
-### 1.3 Fonts
-<img src="https://github.com/user-attachments/assets/053ccf3f-d0b9-4834-95ec-7fb505fccb56" width="500"/>
-
-### 1.4 Color Palette
+### 1.3 Color Palette
 <img src="https://github.com/user-attachments/assets/fb05f081-dd38-48d7-a01c-da9d2c795462" width="500"/>
 
 ---
