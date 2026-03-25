@@ -37,3 +37,9 @@ This section describes the programming rules that must be followed during develo
 
 #### 4. [Branching Strategy](Branching-Strategy)
 This section describes the Git workflow used in the project. It explains how branches are organized, how new features are developed using feature branches, and how changes are merged into the develop and main branches to maintain a stable and controlled development process.
+
+#### 5. [Interesting Funcionalities](Interesting-Funcionalities)
+This section describes the extra functionalities besides the CRUD of each model that make the app stand out from others.
+
+#### 6. [Evidences](Evidences)
+This section displays the 3 main sections of the app and the informacion of where there are implemented.
