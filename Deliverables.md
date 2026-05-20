@@ -51,8 +51,8 @@ The platform would allow for an intuitive and user-friendly interface that simpl
 
 
 ## 4. Architecture Diagram
-<img alt="1 drawio" src="https://github.com/user-attachments/assets/3260acfc-793a-44a2-b859-f9b4f6b0a5d0" />
+<img alt="General" src="https://github.com/user-attachments/assets/9c484a9e-c8be-40ef-afa1-aff0c135f78b" />
 
-<img alt="2 drawio" src="https://github.com/user-attachments/assets/f69b658e-a8dc-4c5e-b06b-140c79573efc" />
+<img alt="Especifico" src="https://github.com/user-attachments/assets/9f9f7892-ef4c-4a3d-9687-c4155a08ea91" />
 
 
